@@ -1,0 +1,98 @@
+{
+  "intro": {
+    "title": {
+      "typography": {
+        "font": {
+          "type": "head",
+          "size": 40,
+          "weight": "bold",
+          "lineHeight": {
+            "mode": "manual",
+            "value": 48
+          },
+          "letterSpacing": "0px"
+        },
+        "inputText": {
+          "text": {
+            "value": "CES&nbsp;2026<br/>AI&nbsp;Docent<br/>",
+            "order": 0,
+            "color": {
+              "type": "solid",
+              "opacity": 100,
+              "solid": { "color": "#000000", "alpha": 100 },
+              "gradient": null
+            }
+          }
+        },
+        "alignment": {
+          "horizontal": "start",
+          "vertical": "middle"
+        }
+      }
+    },
+    "description": {
+      "typography": {
+        "font": {
+          "type": "body",
+          "size": "20",
+          "weight": "regular",
+          "lineHeight": {
+            "mode": "auto",
+            "value": null
+          },
+          "letterSpacing": "0px"
+        },
+        "inputText": {
+          "text": {
+            "value": "32개&nbsp;언어로&nbsp;만나보세요",
+            "order": 1,
+            "color": {
+              "type": "solid",
+              "opacity": 100,
+              "solid": { "color": "#000000", "alpha": 100 },
+              "gradient": null
+            }
+          },
+          "highlight": {
+            "value": "AI&nbsp;오디오&nbsp;가이드와<br/>Q&amp;A&nbsp;챗봇을",
+            "order": 0,
+            "color": {
+              "type": "gradient",
+              "opacity": 100,
+              "solid": null,
+              "gradient": {
+                "gradientType": "linear",
+                "angle": 135,
+                "stops": [
+                  { "color": "#000000", "alpha": 100, "position": 0 },
+                  { "color": "#0D253F", "alpha": 100, "position": 100 }
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "horizontal": "start",
+          "vertical": "middle"
+        }
+      }
+    },
+    "button": {
+      "position": {
+        "alignment": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "rotation": {
+          "rotate": "0deg"
+        }
+      },
+      "layout": {
+        "resizing": {
+          "width": "100%",
+          "height": "72px"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.has-line > div {
+  position: relative;
+}
+
+.has-line > div::before {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #000;
+  content: '';
+}
+
+.has-line > div::after {
+  position: absolute;
+  top: 8px;
+  left: 4px;
+  width: 1px;
+  height: calc(100% + 8px);
+  border-left: 1px dashed #000;
+  content: '';
+}
+
+.has-line > div:last-child::after {
+  display: none;
+}

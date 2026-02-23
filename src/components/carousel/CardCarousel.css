@@ -1,0 +1,25 @@
+@reference "tailwindcss";
+
+.card-carousel .swiper-wrapper {
+  @apply items-center;
+}
+
+.card-carousel .swiper-slide {
+  @apply h-[100vw] w-[72.222222vw] scale-[0.846153] overflow-hidden rounded-xl p-5 opacity-60 transition-[scale,opacity] duration-300 min-[720px]:h-[720px] min-[720px]:w-[520px];
+}
+
+.card-carousel .swiper-slide.swiper-slide-active {
+  @apply scale-100 opacity-100;
+}
+
+.card-carousel .swiper-pagination {
+  @apply relative bottom-0 my-3 flex h-3 items-center justify-center;
+}
+
+.card-carousel .swiper-pagination .swiper-pagination-bullet {
+  @apply size-2 rounded-full bg-white/50 opacity-100;
+}
+
+.card-carousel .swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  @apply bg-white;
+}
